@@ -80,3 +80,7 @@
     padding: 6px 8px;
     cursor: pointer;
 }
+
+.nav-login-mobile {
+    display: none;
+}
