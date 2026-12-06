@@ -1,0 +1,170 @@
+/* Hero Section*/
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.hero-section {
+    background-color: #faf9f6;
+    padding: clamp(28px, 4vw, 48px) 24px clamp(48px, 6vw, 72px);
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(24px, 4vw, 48px);
+}
+
+.hero-content {
+    flex: 1 1 56%;
+    max-width: 620px;
+}
+
+.hero-eyebrow {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #5c635c;
+}
+
+.hero-title {
+    margin: 0 0 16px;
+    font-size: clamp(32px, 4.2vw, 48px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: #202820;
+}
+
+.hero-subtitle {
+    margin: 0 0 32px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #5c635c;
+}
+
+/* Search Bar */
+.hero-search-form {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #eceae4;
+    border-radius: 16px;
+    padding: 8px 8px 8px 18px;
+    box-shadow: 0 10px 30px rgba(32, 40, 32, 0.05);
+}
+
+.search-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-field-query {
+    flex: 1.4;
+    min-width: 0;
+}
+
+.search-field-location {
+    flex: 1;
+    min-width: 140px;
+}
+
+.search-icon {
+    color: #6b726b;
+    flex-shrink: 0;
+}
+
+.hero-search-form input,
+.hero-search-form select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    color: #202820;
+}
+
+.hero-search-form input::placeholder {
+    color: #6b726b;
+}
+
+.search-divider {
+    width: 1px;
+    height: 26px;
+    background-color: #e6e3dc;
+    margin: 0 14px;
+    flex-shrink: 0;
+}
+
+.btn-search {
+    background-color: #202820;
+    color: #ffffff;
+    border: none;
+    border-radius: 11px;
+    padding: 13px 28px;
+    margin-left: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease;
+}
+
+.btn-search:hover {
+    background-color: #2f3a2f;
+}
+
+/* Trust Badges */
+.hero-trust-list {
+    list-style: none;
+    margin: 22px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.hero-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #5c635c;
+}
+
+.hero-trust-item svg {
+    color: #202820;
+    flex-shrink: 0;
+}
+
+/* Right Illustration Container */
+.hero-media {
+    flex: 1 1 44%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    display: block;
+    background-color: #f3f1ec;
+    border-radius: 20px;
+    padding: 20px;
+}
