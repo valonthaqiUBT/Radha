@@ -147,7 +147,7 @@
     color: #5c635c;
 }
 
-.hero-trust-item svg {
+.hero-trust-item img {
     color: #202820;
     flex-shrink: 0;
 }
@@ -222,11 +222,11 @@
     opacity: 0.75;
 }
 
-.categories-see-all:hover svg {
+.categories-see-all:hover img {
     transform: translateX(3px);
 }
 
-.categories-see-all svg {
+.categories-see-all img {
     transition: transform 0.2s ease;
 }
 
@@ -275,10 +275,6 @@
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.category-card.is-active .category-icon-box {
-    background-color: #202820;
-    color: #ffffff;
-}
 
 .category-card-title {
     margin: 0 0 8px;
@@ -431,11 +427,11 @@
     transform: translateY(-1px);
 }
 
-.btn-business-cta:hover svg {
+.btn-business-cta:hover img {
     transform: translateX(3px);
 }
 
-.btn-business-cta svg {
+.btn-business-cta img {
     transition: transform 0.2s ease;
 }
 
