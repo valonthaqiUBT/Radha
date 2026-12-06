@@ -185,3 +185,50 @@
         padding: 18px;
     }
 }
+
+/* How It Works & Business CTA */
+@media (max-width: 900px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-item {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        column-gap: 12px;
+        row-gap: 8px;
+    }
+
+    .step-icon-box,
+    .step-title {
+        margin-bottom: 0;
+    }
+
+    .step-desc {
+        grid-column: 1 / -1;
+    }
+
+    .business-cta-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .how-it-works-section,
+    .business-cta-section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .how-it-works-card,
+    .business-cta-banner {
+        border-radius: 16px;
+    }
+
+    .btn-business-cta {
+        width: 100%;
+        justify-content: center;
+    }
+}
