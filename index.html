@@ -11,6 +11,7 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
+    <!-- header -->
     <header class="site-header">
         <div class="header-container">
             <a href="index.html" class="logo-link" aria-label="Radha Ballina">
@@ -45,7 +46,7 @@
             </button>
         </div>
     </header>
-
+<!-- hero section -->
     <section class="hero-section">
     <div class="hero-container">
         <div class="hero-content">
@@ -128,6 +129,87 @@
                 alt="Ilustrim i pritjes së organizuar në radhë dhe rezervimit të shërbimeve"
                 class="hero-image"
             >
+        </div>
+    </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" aria-labelledby="categories-heading">
+    <div class="categories-container">
+        <div class="categories-header">
+            <div class="categories-heading-group">
+                <h2 id="categories-heading" class="categories-title">Kategoritë kryesore</h2>
+                <p class="categories-subtitle">
+                    Zgjidh kategorinë dhe zbulo bizneset e lira pranë teje.
+                </p>
+            </div>
+            <a href="pages/explore.html" class="categories-see-all">
+                <span>Shiko të gjitha</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+        </div>
+
+        <div class="categories-grid">
+
+            <a href="pages/explore.html?category=berbere" class="category-card is-active">
+                <span class="category-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="6" cy="6" r="3"></circle>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                        <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                        <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                    </svg>
+                </span>
+                <h3 class="category-card-title">Berberë</h3>
+                <p class="category-card-desc">
+                    Qethje, rregullim mjekre dhe stilim klasik.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=sallone-bukurie" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                </span>
+                <h3 class="category-card-title">Sallone bukurie</h3>
+                <p class="category-card-desc">
+                    Trajtime fytyre, flokësh dhe kujdes estetik.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=restorante" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                        <path d="M7 2v20"></path>
+                        <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"></path>
+                    </svg>
+                </span>
+                <h3 class="category-card-title">Restorante</h3>
+                <p class="category-card-desc">
+                    Rezervo tavolinën tënde për drekë ose darkë.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=vetura-me-qira" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M5 17h14v-5l-2-5H7L5 12v5z"></path>
+                        <circle cx="7.5" cy="17.5" r="1.5"></circle>
+                        <circle cx="16.5" cy="17.5" r="1.5"></circle>
+                    </svg>
+                </span>
+                <h3 class="category-card-title">Vetura me qira</h3>
+                <p class="category-card-desc">
+                    Automjete të gatshme për udhëtime ditore e javore.
+                </p>
+            </a>
+
         </div>
     </div>
 </section>
