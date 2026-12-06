@@ -236,7 +236,6 @@
 
 /* Footer */
 
-@media (max-width: 900px) {
 @media (max-width: 600px) {
     .site-footer {
         padding: 36px 16px 24px;
