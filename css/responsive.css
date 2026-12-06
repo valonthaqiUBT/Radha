@@ -232,3 +232,19 @@
         justify-content: center;
     }
 }
+
+
+/* Footer */
+
+@media (max-width: 900px) {
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 36px 16px 24px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+        padding-bottom: 28px;
+    }
+}

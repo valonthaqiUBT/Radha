@@ -438,3 +438,125 @@
 .btn-business-cta svg {
     transition: transform 0.2s ease;
 }
+
+
+
+/* footer section */
+
+.site-footer {
+    background-color: #f7f5f0;
+    border-top: 1px solid #e7e3da;
+    padding: 48px 24px 28px;
+    color: #5c635c;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #e6e2d8;
+}
+
+/* Brand Mark */
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #202820;
+    margin-bottom: 12px;
+}
+
+.footer-logo-bars {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.footer-logo-bars span {
+    display: block;
+    height: 2.5px;
+    border-radius: 2px;
+    background-color: #202820;
+}
+
+.footer-logo-bars span:nth-child(1) {
+    width: 16px;
+}
+
+.footer-logo-bars span:nth-child(2) {
+    width: 12px;
+    background-color: #d9a66b;
+}
+
+.footer-logo-bars span:nth-child(3) {
+    width: 8px;
+}
+
+.footer-logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #202820;
+}
+
+.footer-logo-text span {
+    color: #d9a66b;
+}
+
+.footer-tagline {
+    margin: 0;
+    max-width: 270px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #6b726b;
+}
+
+/* Columns & Lists */
+.footer-heading {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #202820;
+}
+
+.footer-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-list a,
+.footer-list span {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #6b726b;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-list a:hover {
+    color: #202820;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    padding-top: 22px;
+}
+
+.footer-copyright {
+    margin: 0;
+    font-size: 12px;
+    color: #777d77;
+}
