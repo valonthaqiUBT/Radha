@@ -247,3 +247,21 @@
         padding-bottom: 28px;
     }
 }
+
+/* Explore Businesses */
+@media (max-width: 900px) {
+    .businesses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .businesses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pagination-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
