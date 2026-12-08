@@ -5,45 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Radha — Hyr</title>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/header.css">
-    <link rel="stylesheet" href="../css/components.css">
-    <link rel="stylesheet" href="../css/responsive.css">
     <script src="../js/main.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <div class="header-container">
-            <a href="../index.html" class="logo-link" aria-label="Radha Ballina">
-                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
-                    <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
-                    <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
-                </svg>
-                <span class="logo-text">Radha.</span>
+    <div class="login-page">
+        <div class="login-left">
+            <a href="../index.html" class="login-logo">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#FFFFFF"></rect>
+                <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
+                <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#D5E3D5"></rect>
+              </svg>
+                <span>Radha.</span>
             </a>
 
-            <nav class="main-navigation" id="main-navigation" aria-label="Navigimi kryesor">
-                <ul class="nav-list">
-                    <li><a href="../index.html">Ballina</a></li>
-                    <li><a href="explore.html">Eksploro</a></li>
-                    <li><a href="../index.html#how-it-works-card">Si funksionon</a></li>
-                    <li><a href="../index.html#na-kontakto">Na kontakto</a></li>
-                </ul>
-            </nav>
-
-            <div class="header-actions">
-                <a href="login.html" class="nav-login">Hyr</a>
-                <a href="register.html" class="btn btn-primary">Regjistrohu</a>
+            <div>
+                <h1>Një radhë.<br>Shumë mundësi.</h1>
+                <p>Qasje e shpejtë në terminët e tu të ardhshëm ose në panelin e menaxhimit të biznesit.</p>
             </div>
 
-            <button class="menu-button" type="button" aria-label="Hap menynë" aria-expanded="false" aria-controls="main-navigation">
-                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#141413"></rect>
-                    <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#141413"></rect>
-                    <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#141413"></rect>
-                </svg>
-            </button>
+            <p class="login-copy">© 2026 radha. Kosovë</p>
         </div>
-    </header>
+
+        <div class="login-right">
+            <form class="login-box">
+                <h2>Mirë se u ktheve!</h2>
+                <p>Shkruaj të dhënat e llogarisë sate për të vazhduar me rezervimet.</p>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="emri@shembull.com" required>
+
+                <label for="password">Fjalëkalimi</label>
+                <div class="password-row">
+                    <input type="password" id="password" placeholder="Shkruani fjalëkalimin" required>
+                    <button type="button" id="toggle-password-btn">Show</button>
+                </div>
+
+                <div class="login-row">
+                    <label><input type="checkbox"> Më mbaj mend</label>
+                    <a href="#">Ke harruar fjalëkalimin?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Hyr</button>
+
+                <p class="login-footer-text">Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+            </form>
+        </div>
+    </div>
 </body>
 </html>
+
+<!-- todo: make login send you to ballina(index.html), make the login responsive for mobile as well. Make the register form. -->
