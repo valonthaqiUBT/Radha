@@ -11,6 +11,7 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
+    <!-- header -->
     <header class="site-header">
         <div class="header-container">
             <a href="index.html" class="logo-link" aria-label="Radha Ballina">
@@ -45,5 +46,243 @@
             </button>
         </div>
     </header>
+<!-- hero section -->
+    <section class="hero-section">
+    <div class="hero-container">
+        <div class="hero-content">
+            <p class="hero-eyebrow">Një radhë. Shumë mundësi.</p>
+            <h1 class="hero-title">Koha jote. Zgjedhja jote.</h1>
+            <p class="hero-subtitle">
+                Gjej shërbimin që të duhet dhe rezervo vendin tënd në pak sekonda.
+            </p>
+
+            <form class="hero-search-form" action="pages/explore.html" method="get">
+                <div class="search-field search-field-query">
+                    <img src="assets/icons/search.png" class="search-icon" width="18" height="18" alt="" aria-hidden="true">
+                    <label for="hero-service" class="visually-hidden">Çfarë po kërkon?</label>
+                    <input
+                        type="text"
+                        id="hero-service"
+                        name="q"
+                        list="service-suggestions"
+                        placeholder="Çfarë po kërkon?"
+                        autocomplete="off"
+                    >
+                    <datalist id="service-suggestions">
+                        <option value="Berberë"></option>
+                        <option value="Sallone bukurie"></option>
+                        <option value="Restorante"></option>
+                        <option value="Rent a Car"></option>
+                    </datalist>
+                </div>
+
+                <div class="search-divider" aria-hidden="true"></div>
+
+                <div class="search-field search-field-location">
+                    <img src="assets/icons/location.png" class="search-icon" width="18" height="18" alt="" aria-hidden="true">
+                    <label for="hero-location" class="visually-hidden">Lokacioni</label>
+                    <select id="hero-location" name="location">
+                        <option value="">Lokacioni</option>
+                        <option value="prishtine">Prishtinë</option>
+                        <option value="prizren">Prizren</option>
+                        <option value="peje">Pejë</option>
+                        <option value="gjakove">Gjakovë</option>
+                        <option value="ferizaj">Ferizaj</option>
+                        <option value="gjilan">Gjilan</option>
+                        <option value="mitrovice">Mitrovicë</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-search">Kërko</button>
+            </form>
+
+            <ul class="hero-trust-list">
+                <li class="hero-trust-item">
+                    <img src="assets/icons/trust-check.png" width="16" height="16" alt="" aria-hidden="true">
+                    <span>Biznese të verifikuara në Kosovë</span>
+                </li>
+                <li class="hero-trust-item">
+                    <img src="assets/icons/trust-clock.png" width="16" height="16" alt="" aria-hidden="true">
+                    <span>Konfirmim i menjëhershëm</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="hero-media">
+            <img
+                src="assets/images/Queue-bro.svg"
+                alt="Ilustrim i pritjes së organizuar në radhë dhe rezervimit të shërbimeve"
+                class="hero-image"
+            >
+        </div>
+    </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" aria-labelledby="categories-heading">
+    <div class="categories-container">
+        <div class="categories-header">
+            <div class="categories-heading-group">
+                <h2 id="categories-heading" class="categories-title">Kategoritë kryesore</h2>
+                <p class="categories-subtitle">
+                    Zgjidh kategorinë dhe zbulo bizneset e lira pranë teje.
+                </p>
+            </div>
+            <a href="pages/explore.html" class="categories-see-all">
+                <span>Shiko të gjitha</span>
+                <img src="assets/icons/arrow-right.png" width="16" height="16" alt="" aria-hidden="true">
+            </a>
+        </div>
+
+        <div class="categories-grid">
+
+            <a href="pages/explore.html?category=berbere" class="category-card is-active">
+                <span class="category-icon-box" aria-hidden="true">
+                    <img src="assets/icons/cat-barber.png" width="20" height="20" alt="" aria-hidden="true">
+                </span>
+                <h3 class="category-card-title">Berberë</h3>
+                <p class="category-card-desc">
+                    Qethje, rregullim mjekre dhe stilim klasik.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=sallone-bukurie" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <img src="assets/icons/cat-beauty.png" width="20" height="20" alt="" aria-hidden="true">
+                </span>
+                <h3 class="category-card-title">Sallone bukurie</h3>
+                <p class="category-card-desc">
+                    Trajtime fytyre, flokësh dhe kujdes estetik.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=restorante" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <img src="assets/icons/cat-restaurant.png" width="20" height="20" alt="" aria-hidden="true">
+                </span>
+                <h3 class="category-card-title">Restorante</h3>
+                <p class="category-card-desc">
+                    Rezervo tavolinën tënde për drekë ose darkë.
+                </p>
+            </a>
+
+            <a href="pages/explore.html?category=vetura-me-qira" class="category-card">
+                <span class="category-icon-box" aria-hidden="true">
+                    <img src="assets/icons/cat-car.png" width="20" height="20" alt="" aria-hidden="true">
+                </span>
+                <h3 class="category-card-title">Vetura me qira</h3>
+                <p class="category-card-desc">
+                    Automjete të gatshme për udhëtime ditore e javore.
+                </p>
+            </a>
+
+        </div>
+    </div>
+    </section>
+
+
+    <!-- How It Works -->
+    <section class="how-it-works-section" aria-labelledby="how-it-works-heading">
+        <div class="how-it-works-container">
+            <div class="how-it-works-card">
+                <header class="how-it-works-header">
+                    <h2 id="how-it-works-heading" class="how-it-works-title">Si funksionon</h2>
+                    <p class="how-it-works-subtitle">
+                        Tre hapa të thjeshtë për të organizuar kohën tënde pa telefonata dhe pa pritje.
+                    </p>
+                </header>
+
+                <div class="steps-grid">
+
+                    <article class="step-item">
+                        <span class="step-icon-box" aria-hidden="true">
+                            <img src="assets/icons/step-search.png" width="18" height="18" alt="" aria-hidden="true">
+                        </span>
+                        <h3 class="step-title">Zgjidh</h3>
+                        <p class="step-desc">
+                            Shfleto berberë, sallone bukurie, restorante apo vetura me qira sipas qytetit dhe vlerësimeve reale.
+                        </p>
+                    </article>
+
+                    <article class="step-item">
+                        <span class="step-icon-box" aria-hidden="true">
+                            <img src="assets/icons/step-calendar.png" width="18" height="18" alt="" aria-hidden="true">
+                        </span>
+                        <h3 class="step-title">Rezervo</h3>
+                        <p class="step-desc">
+                            Zgjidh shërbimin, stafin dhe orarin që të përshtatet më së miri dhe konfirmo menjëherë.
+                        </p>
+                    </article>
+
+                    <article class="step-item">
+                        <span class="step-icon-box" aria-hidden="true">
+                            <img src="assets/icons/step-smile.png" width="18" height="18" alt="" aria-hidden="true">
+                        </span>
+                        <h3 class="step-title">Shijo</h3>
+                        <p class="step-desc">
+                            Paraqitu në terminin tënd të rezervuar me qetësi dhe menaxho rezervimet lehtësisht nga llogaria jote.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business CTA Banner -->
+    <section class="business-cta-section" aria-labelledby="business-cta-heading">
+        <div class="business-cta-container">
+            <div class="business-cta-banner">
+                <div class="business-cta-text">
+                    <h2 id="business-cta-heading" class="business-cta-title">
+                        Ke një biznes? Bëhu pjesë e Radha.
+                    </h2>
+                    <p class="business-cta-desc">
+                        Menaxho terminët, shërbimet, orarin e punës dhe klientët e rinj nga një panel i vetëm, i thjeshtë dhe i pastër.
+                    </p>
+                </div>
+
+                <a href="pages/business-register.html" class="btn-business-cta">
+                    <span>Regjistro biznesin</span>
+                    <img src="assets/icons/cta-arrow.png" width="16" height="16" alt="" aria-hidden="true">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo" aria-label="Radha Kryefaqja">
+                    <span class="footer-logo-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span class="footer-logo-text">radha<span>.</span></span>
+                </a>
+                <p class="footer-tagline">
+                    Një radhë. Shumë mundësi. Platforma moderne për rezervime dhe termine në Kosovë.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-heading">Kontakti</h2>
+                <ul class="footer-list footer-contact-list">
+                    <li><a href="mailto:info@radha.xk">info@radha.xk</a></li>
+                    <li><a href="tel:+38344123456">+383 44 123 456</a></li>
+                    <li><span>Rr. Nëna Terezë, Prishtinë</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                &copy; 2026 radha. Të gjitha të drejtat e rezervuara.
+            </p>
+        </div>
+    </div>
+    </footer>
 </body>
 </html>
