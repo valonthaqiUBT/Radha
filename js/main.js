@@ -97,3 +97,18 @@ if (businessCards.length > 0 && showMoreBtn) {
         });
     }
 }
+
+const passwordInput = document.getElementById("password");
+const togglePasswordBtn = document.getElementById("toggle-password-btn");
+
+if (passwordInput && togglePasswordBtn) {
+    togglePasswordBtn.addEventListener("click", () => {
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            togglePasswordBtn.textContent = "Hide";
+        } else {
+            passwordInput.type = "password";
+            togglePasswordBtn.textContent = "Show";
+        }
+    });
+}
