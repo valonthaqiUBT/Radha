@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    background: #faf9f6;
+}
+
+.register-box {
+    max-width: 460px;
+}
+
+.register-box input[type="tel"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd9cf;
+    border-radius: 8px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.account-tabs {
+    display: flex;
+    gap: 4px;
+    background: #ffffff;
+    border: 1px solid #ddd9cf;
+    border-radius: 8px;
+    padding: 4px;
+    margin-bottom: 16px;
+}
+
+.account-tab {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #6b726b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.account-tab.is-active {
+    background: #202820;
+    color: #ffffff;
+}
+
+.register-row {
+    display: flex;
+    gap: 12px;
+}
+
+.register-col {
+    flex: 1;
+}
+
+.register-box .terms-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 14px 0 18px;
+    font-size: 13px;
+    color: #6b726b;
+}
+
+.form-message {
+    display: none;
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: #b4433a;
+}
+
+.form-message.is-success {
+    color: #202820;
+}
+
+@media (max-width: 600px) {
+    .register-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
