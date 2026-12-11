@@ -644,3 +644,40 @@ body {
     margin-top: 16px;
 }
 
+
+/* Contact form */
+.contact-box {
+    max-width: 520px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.contact-form {
+    margin-top: 24px;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #202820;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ddd9cf;
+    border-radius: 8px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #202820;
+}
