@@ -265,3 +265,14 @@
         gap: 12px;
     }
 }
+
+/* Business dashboard */
+@media (max-width: 900px) {
+    .dashboard-section {
+        padding: 20px 16px;
+    }
+
+    .table-wrap {
+        overflow-x: auto;
+    }
+}
