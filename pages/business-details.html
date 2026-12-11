@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radha — Berberhana Tradita</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/auth.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="logo-link">
+                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none">
+                    <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
+                    <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
+                    <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
+                </svg>
+                <span class="logo-text">Radha.</span>
+            </a>
+
+            <nav class="main-navigation" id="main-navigation">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Ballina</a></li>
+                    <li><a href="explore.html">Eksploro</a></li>
+                    <li><a href="../index.html#how-it-works-card">Si funksionon</a></li>
+                    <li><a href="contact.html">Na kontakto</a></li>
+                    <li><a href="dashboard.html">Paneli</a></li>
+                    <li class="nav-login-mobile"><a href="login.html">Hyr</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="nav-login">Hyr</a>
+                <a href="register.html" class="btn-primary">Regjistrohu</a>
+            </div>
+
+            <button class="menu-button" type="button">
+                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none">
+                    <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#141413"></rect>
+                    <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#141413"></rect>
+                    <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#141413"></rect>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- Biznesi -->
+        <section class="business-card details-card">
+            <div class="details-image">
+                <img src="../assets/images/barbershop.jpg" alt="Berberhana Tradita">
+            </div>
+            <div class="details-header">
+                <div>
+                    <h1>Berberhana Tradita</h1>
+                    <p class="business-price">Rr. Rexhep Luci 14, Prishtinë • E hënë - E shtunë: 09:00 - 20:00</p>
+                </div>
+                <a href="#rezervo" class="btn-primary">Rezervo tani</a>
+            </div>
+        </section>
+
+        <!-- Rreth biznesit -->
+        <section class="how-it-works-card dashboard-section">
+            <h2 class="how-it-works-title">Rreth biznesit</h2>
+            <p class="how-it-works-subtitle">Berberhana Tradita kombinon mjeshtërinë klasike të qethjes me një ambient të qetë e modern në zemër të Prishtinës.</p>
+
+            <table class="dashboard-table">
+                <tr>
+                    <td>Qethje klasike</td>
+                    <td>12 €</td>
+                </tr>
+                <tr>
+                    <td>Qethje + Rregullim mjekre</td>
+                    <td>18 €</td>
+                </tr>
+                <tr>
+                    <td>Rregullim mjekre</td>
+                    <td>8 €</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Rezervimi -->
+        <section class="how-it-works-card dashboard-section" id="rezervo">
+            <h2 class="how-it-works-title">Rezervo terminin</h2>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="register-row">
+                    <div class="register-col">
+                        <label for="client-name">Emri dhe mbiemri</label>
+                        <input type="text" id="client-name" name="name">
+                    </div>
+                    <div class="register-col">
+                        <label for="client-phone">Telefoni</label>
+                        <input type="tel" id="client-phone" name="phone">
+                    </div>
+                </div>
+
+                <div class="register-row">
+                    <div class="register-col">
+                        <label for="service">Shërbimi</label>
+                        <select id="service" name="service" class="details-select">
+                            <option>Qethje klasike (12 €)</option>
+                            <option>Qethje + Rregullim mjekre (18 €)</option>
+                            <option>Rregullim mjekre (8 €)</option>
+                        </select>
+                    </div>
+                    <div class="register-col">
+                        <label for="date">Data</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+                </div>
+
+                <label>Oraret e lira</label>
+                <div class="time-list">
+                        <label class="time-option">
+                            <input type="radio" name="time" value="10:00">
+                            10:00
+                        </label>
+                        <label class="time-option">
+                            <input type="radio" name="time" value="11:30">
+                            11:30
+                        </label>
+                        <label class="time-option">
+                            <input type="radio" name="time" value="14:30">
+                            14:30
+                        </label>
+                        <label class="time-option">
+                            <input type="radio" name="time" value="16:00">
+                            16:00
+                        </label>
+                        <label class="time-option">
+                            <input type="radio" name="time" value="17:30">
+                            17:30
+                        </label>
+                        <label class="time-option">
+                            <input type="radio" name="time" value="19:00">
+                            19:00
+                        </label>
+                </div>
+
+                <label for="notes">Shënime</label>
+                <textarea id="notes" name="notes" rows="3"></textarea>
+
+                <button type="submit" class="login-btn save-btn">Konfirmo rezervimin</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="../index.html" class="footer-logo" aria-label="Radha Kryefaqja">
+                    <span class="footer-logo-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span class="footer-logo-text">radha<span>.</span></span>
+                </a>
+                <p class="footer-tagline">
+                    Një radhë. Shumë mundësi. Platforma moderne për rezervime dhe termine në Kosovë.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-heading">Kontakti</h2>
+                <ul class="footer-list footer-contact-list">
+                    <li><a href="mailto:info@radha.xk">info@radha.xk</a></li>
+                    <li><a href="tel:+38344123456">+383 44 123 456</a></li>
+                    <li><span>Rr. Nëna Terezë, Prishtinë</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                &copy; 2026 radha. Të gjitha të drejtat e rezervuara.
+            </p>
+        </div>
+    </div>
+    </footer>
+</body>
+</html>
