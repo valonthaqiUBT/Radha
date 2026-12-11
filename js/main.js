@@ -1,108 +1,71 @@
+// Mobile menu
 const menuButton = document.querySelector(".menu-button");
 const mainNavigation = document.querySelector(".main-navigation");
-const navList = document.querySelector(".nav-list");
-const navLogin = document.querySelector(".header-actions .nav-login");
 
-if (menuButton && mainNavigation) {
-    let mobileLoginItem = null;
-
-    if (navList && navLogin) {
-        mobileLoginItem = document.createElement("li");
-        mobileLoginItem.className = "nav-login-mobile";
-
-        const mobileLoginLink = document.createElement("a");
-        mobileLoginLink.href = navLogin.getAttribute("href");
-        mobileLoginLink.textContent = navLogin.textContent;
-
-        mobileLoginItem.appendChild(mobileLoginLink);
-        navList.appendChild(mobileLoginItem);
-    }
-
-    menuButton.addEventListener("click", () => {
-        const isOpen = mainNavigation.classList.toggle("is-open");
-        menuButton.setAttribute("aria-expanded", String(isOpen));
+if (menuButton) {
+    menuButton.addEventListener("click", function () {
+        mainNavigation.classList.toggle("is-open");
     });
 }
 
-const businessCards = document.querySelectorAll(".business-card");
-const showMoreBtn = document.getElementById("show-more-btn");
+// Search on the explore page
 const searchForm = document.querySelector(".hero-search-form");
 const searchInput = document.getElementById("hero-service");
 const locationSelect = document.getElementById("hero-location");
+const businessCards = document.querySelectorAll(".business-card");
 const noResultsMsg = document.getElementById("no-results-msg");
+const showMoreBtn = document.getElementById("show-more-btn");
 
-if (businessCards.length > 0 && showMoreBtn) {
-    let visibleCount = 6;
+let showAll = false;
 
-    function updateVisibleCards() {
-        const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
-        const city = locationSelect ? locationSelect.value.trim().toLowerCase() : "";
-        const isFiltering = query !== "" || city !== "";
+function showCards() {
+    const text = searchInput.value.toLowerCase();
+    const city = locationSelect.value.toLowerCase();
+    let shown = 0;
 
-        if (isFiltering) {
-            let matchCount = 0;
+    for (let i = 0; i < businessCards.length; i++) {
+        const cardText = businessCards[i].textContent.toLowerCase();
+        const matches = cardText.includes(text) && cardText.includes(city);
 
-            for (let i = 0; i < businessCards.length; i++) {
-                const text = businessCards[i].textContent.toLowerCase();
-                const cityEl = businessCards[i].querySelector(".category-card-desc");
-                const cardCity = cityEl ? cityEl.textContent.toLowerCase().replace(/ë/g, "e") : "";
-
-                const matchesQuery = query === "" || text.includes(query);
-                const matchesCity = city === "" || cardCity.includes(city);
-
-                if (matchesQuery && matchesCity) {
-                    businessCards[i].style.display = "";
-                    matchCount++;
-                } else {
-                    businessCards[i].style.display = "none";
-                }
-            }
-
-            showMoreBtn.style.display = "none";
-            if (noResultsMsg) {
-                noResultsMsg.style.display = matchCount === 0 ? "block" : "none";
-            }
-            return;
+        if (matches && (shown < 6 || showAll)) {
+            businessCards[i].style.display = "block";
+            shown++;
+        } else {
+            businessCards[i].style.display = "none";
         }
-
-        for (let i = 0; i < businessCards.length; i++) {
-            businessCards[i].style.display = i < visibleCount ? "" : "none";
-        }
-
-        if (noResultsMsg) {
-            noResultsMsg.style.display = "none";
-        }
-        showMoreBtn.style.display = visibleCount >= businessCards.length ? "none" : "";
     }
 
-    updateVisibleCards();
-
-    showMoreBtn.addEventListener("click", () => {
-        visibleCount += 10;
-        updateVisibleCards();
-    });
-
-    if (searchInput) {
-        searchInput.addEventListener("input", updateVisibleCards);
-    }
-
-    if (locationSelect) {
-        locationSelect.addEventListener("change", updateVisibleCards);
-    }
-
-    if (searchForm) {
-        searchForm.addEventListener("submit", (e) => {
-            e.preventDefault();
-            updateVisibleCards();
-        });
+    if (shown === 0) {
+        noResultsMsg.style.display = "block";
+    } else {
+        noResultsMsg.style.display = "none";
     }
 }
 
+if (searchForm) {
+    showCards();
+
+    searchInput.addEventListener("input", showCards);
+    locationSelect.addEventListener("change", showCards);
+
+    searchForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        showCards();
+    });
+
+    showMoreBtn.addEventListener("click", function () {
+        showAll = true;
+        showMoreBtn.style.display = "none";
+        showCards();
+    });
+}
+
+// Show / hide password
 const passwordInput = document.getElementById("password");
 const togglePasswordBtn = document.getElementById("toggle-password-btn");
 
-if (passwordInput && togglePasswordBtn) {
-    togglePasswordBtn.addEventListener("click", () => {
+if (togglePasswordBtn) {
+    togglePasswordBtn.addEventListener("click", function () {
         if (passwordInput.type === "password") {
             passwordInput.type = "text";
             togglePasswordBtn.textContent = "Hide";
