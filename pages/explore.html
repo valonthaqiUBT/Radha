@@ -7,14 +7,15 @@
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/header.css">
     <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../css/responsive.css">
     <script src="../js/main.js" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="header-container">
-            <a href="../index.html" class="logo-link" aria-label="Radha Ballina">
-                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <a href="../index.html" class="logo-link">
+                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none">
                     <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
                     <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
                     <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
@@ -22,22 +23,23 @@
                 <span class="logo-text">Radha.</span>
             </a>
 
-            <nav class="main-navigation" id="main-navigation" aria-label="Navigimi kryesor">
+            <nav class="main-navigation" id="main-navigation">
                 <ul class="nav-list">
                     <li><a href="../index.html">Ballina</a></li>
                     <li><a href="explore.html">Eksploro</a></li>
                     <li><a href="../index.html#how-it-works-card">Si funksionon</a></li>
                     <li><a href="contact.html">Na kontakto</a></li>
+                    <li class="nav-login-mobile"><a href="login.html">Hyr</a></li>
                 </ul>
             </nav>
 
             <div class="header-actions">
                 <a href="login.html" class="nav-login">Hyr</a>
-                <a href="register.html" class="btn btn-primary">Regjistrohu</a>
+                <a href="register.html" class="btn-primary">Regjistrohu</a>
             </div>
 
-            <button class="menu-button" type="button" aria-label="Hap menynë" aria-expanded="false" aria-controls="main-navigation">
-                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <button class="menu-button" type="button">
+                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none">
                     <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#141413"></rect>
                     <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#141413"></rect>
                     <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#141413"></rect>
@@ -50,40 +52,25 @@
         <div class="categories-container">
             <h1 class="hero-title">Gjej vendin e duhur.</h1>
             <p class="hero-subtitle">Shfleto biznese të verifikuara në Prishtinë, Prizren, Ferizaj, Lipjan dhe qytete të tjera të Kosovës.</p>
-            <form class="hero-search-form" action="explore.html" method="get">
+            <form class="hero-search-form">
                 <div class="search-field search-field-query">
-                    <img src="../assets/icons/search.png" class="search-icon" width="18" height="18" alt="" aria-hidden="true">
-                    <label for="hero-service" class="visually-hidden">Çfarë po kërkon?</label>
-                    <input
-                        type="text"
-                        id="hero-service"
-                        name="q"
-                        list="service-suggestions"
-                        placeholder="Kërko emër biznesi ose shërbim (p.sh. qethje, darkë)..."
-                        autocomplete="off"
-                    >
-                    <datalist id="service-suggestions">
-                        <option value="Berberë"></option>
-                        <option value="Sallone bukurie"></option>
-                        <option value="Restorante"></option>
-                        <option value="Rent a Car"></option>
-                    </datalist>
+                    <img src="../assets/icons/search.png" class="search-icon" width="18" height="18" alt="">
+                    <input type="text" id="hero-service" placeholder="Kërko emër biznesi ose shërbim (p.sh. qethje, darkë)...">
                 </div>
 
-                <div class="search-divider" aria-hidden="true"></div>
+                <div class="search-divider"></div>
 
                 <div class="search-field search-field-location">
-                    <img src="../assets/icons/location.png" class="search-icon" width="18" height="18" alt="" aria-hidden="true">
-                    <label for="hero-location" class="visually-hidden">Te gjitha qytetet</label>
-                    <select id="hero-location" name="location">
+                    <img src="../assets/icons/location.png" class="search-icon" width="18" height="18" alt="">
+                    <select id="hero-location">
                         <option value="">Te gjitha qytetet</option>
-                        <option value="prishtine">Prishtinë</option>
-                        <option value="prizren">Prizren</option>
-                        <option value="peje">Pejë</option>
-                        <option value="gjakove">Gjakovë</option>
-                        <option value="ferizaj">Ferizaj</option>
-                        <option value="gjilan">Gjilan</option>
-                        <option value="mitrovice">Mitrovicë</option>
+                        <option value="Prishtinë">Prishtinë</option>
+                        <option value="Prizren">Prizren</option>
+                        <option value="Pejë">Pejë</option>
+                        <option value="Gjakovë">Gjakovë</option>
+                        <option value="Ferizaj">Ferizaj</option>
+                        <option value="Gjilan">Gjilan</option>
+                        <option value="Mitrovicë">Mitrovicë</option>
                     </select>
                 </div>
 
@@ -203,12 +190,12 @@
         </div>
     </section>
 
-    <footer class="site-footer">
+    <footer class="site-footer" id="na-kontakto">
     <div class="footer-container">
         <div class="footer-top">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo" aria-label="Radha Kryefaqja">
-                    <span class="footer-logo-bars" aria-hidden="true">
+                <a href="index.html" class="footer-logo">
+                    <span class="footer-logo-bars">
                         <span></span>
                         <span></span>
                         <span></span>
@@ -222,7 +209,7 @@
 
             <div class="footer-col">
                 <h2 class="footer-heading">Kontakti</h2>
-                <ul class="footer-list footer-contact-list">
+                <ul class="footer-list">
                     <li><a href="mailto:info@radha.xk">info@radha.xk</a></li>
                     <li><a href="tel:+38344123456">+383 44 123 456</a></li>
                     <li><span>Rr. Nëna Terezë, Prishtinë</span></li>

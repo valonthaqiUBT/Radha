@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -14,8 +15,8 @@
     <!-- header -->
     <header class="site-header">
         <div class="header-container">
-            <a href="index.html" class="logo-link" aria-label="Radha Ballina">
-                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <a href="index.html" class="logo-link">
+                <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none">
                     <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
                     <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#D9A66B"></rect>
                     <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#202820"></rect>
@@ -23,22 +24,23 @@
                 <span class="logo-text">Radha.</span>
             </a>
 
-            <nav class="main-navigation" id="main-navigation" aria-label="Navigimi kryesor">
+            <nav class="main-navigation" id="main-navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Ballina</a></li>
                     <li><a href="pages/explore.html">Eksploro</a></li>
                     <li><a href="#how-it-works-card">Si funksionon</a></li>
                     <li><a href="pages/contact.html">Na kontakto</a></li>
+                    <li class="nav-login-mobile"><a href="pages/login.html">Hyr</a></li>
                 </ul>
             </nav>
 
             <div class="header-actions">
                 <a href="pages/login.html" class="nav-login">Hyr</a>
-                <a href="pages/register.html" class="btn btn-primary">Regjistrohu</a>
+                <a href="pages/register.html" class="btn-primary">Regjistrohu</a>
             </div>
 
-            <button class="menu-button" type="button" aria-label="Hap menynë" aria-expanded="false" aria-controls="main-navigation">
-                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <button class="menu-button" type="button">
+                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none">
                     <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#141413"></rect>
                     <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#141413"></rect>
                     <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#141413"></rect>
@@ -58,11 +60,11 @@
 
             <ul class="hero-trust-list">
                 <li class="hero-trust-item">
-                    <img src="assets/icons/trust-check.png" width="16" height="16" alt="" aria-hidden="true">
+                    <img src="assets/icons/trust-check.png" width="16" height="16" alt="">
                     <span>Biznese të verifikuara në Kosovë</span>
                 </li>
                 <li class="hero-trust-item">
-                    <img src="assets/icons/trust-clock.png" width="16" height="16" alt="" aria-hidden="true">
+                    <img src="assets/icons/trust-clock.png" width="16" height="16" alt="">
                     <span>Konfirmim i menjëhershëm</span>
                 </li>
             </ul>
@@ -81,7 +83,7 @@
     </section>
 
     <!-- Categories Section -->
-    <section class="categories-section" aria-labelledby="categories-heading">
+    <section class="categories-section">
     <div class="categories-container">
         <div class="categories-header">
             <div class="categories-heading-group">
@@ -92,15 +94,15 @@
             </div>
             <a href="pages/explore.html" class="categories-see-all">
                 <span>Shiko të gjitha</span>
-                <img src="assets/icons/arrow-right.png" width="16" height="16" alt="" aria-hidden="true">
+                <img src="assets/icons/arrow-right.png" width="16" height="16" alt="">
             </a>
         </div>
 
         <div class="categories-grid">
 
-            <a href="pages/explore.html?category=berbere" class="category-card is-active">
-                <span class="category-icon-box" aria-hidden="true">
-                    <img src="assets/icons/cat-barber.png" width="20" height="20" alt="" aria-hidden="true">
+            <a href="pages/explore.html" class="category-card">
+                <span class="category-icon-box">
+                    <img src="assets/icons/cat-barber.png" width="20" height="20" alt="">
                 </span>
                 <h3 class="category-card-title">Berberë</h3>
                 <p class="category-card-desc">
@@ -108,9 +110,9 @@
                 </p>
             </a>
 
-            <a href="pages/explore.html?category=sallone-bukurie" class="category-card">
-                <span class="category-icon-box" aria-hidden="true">
-                    <img src="assets/icons/cat-beauty.png" width="20" height="20" alt="" aria-hidden="true">
+            <a href="pages/explore.html" class="category-card">
+                <span class="category-icon-box">
+                    <img src="assets/icons/cat-beauty.png" width="20" height="20" alt="">
                 </span>
                 <h3 class="category-card-title">Sallone bukurie</h3>
                 <p class="category-card-desc">
@@ -118,9 +120,9 @@
                 </p>
             </a>
 
-            <a href="pages/explore.html?category=restorante" class="category-card">
-                <span class="category-icon-box" aria-hidden="true">
-                    <img src="assets/icons/cat-restaurant.png" width="20" height="20" alt="" aria-hidden="true">
+            <a href="pages/explore.html" class="category-card">
+                <span class="category-icon-box">
+                    <img src="assets/icons/cat-restaurant.png" width="20" height="20" alt="">
                 </span>
                 <h3 class="category-card-title">Restorante</h3>
                 <p class="category-card-desc">
@@ -128,9 +130,9 @@
                 </p>
             </a>
 
-            <a href="pages/explore.html?category=vetura-me-qira" class="category-card">
-                <span class="category-icon-box" aria-hidden="true">
-                    <img src="assets/icons/cat-car.png" width="20" height="20" alt="" aria-hidden="true">
+            <a href="pages/explore.html" class="category-card">
+                <span class="category-icon-box">
+                    <img src="assets/icons/cat-car.png" width="20" height="20" alt="">
                 </span>
                 <h3 class="category-card-title">Vetura me qira</h3>
                 <p class="category-card-desc">
@@ -144,7 +146,7 @@
 
 
     <!-- How It Works -->
-    <section class="how-it-works-section" aria-labelledby="how-it-works-heading">
+    <section class="how-it-works-section">
         <div class="how-it-works-container">
             <div id="how-it-works-card" class="how-it-works-card">
                 <header class="how-it-works-header">
@@ -157,8 +159,8 @@
                 <div class="steps-grid">
 
                     <article class="step-item">
-                        <span class="step-icon-box" aria-hidden="true">
-                            <img src="assets/icons/step-search.png" width="18" height="18" alt="" aria-hidden="true">
+                        <span class="step-icon-box">
+                            <img src="assets/icons/step-search.png" width="18" height="18" alt="">
                         </span>
                         <h3 class="step-title">Zgjidh</h3>
                         <p class="step-desc">
@@ -167,8 +169,8 @@
                     </article>
 
                     <article class="step-item">
-                        <span class="step-icon-box" aria-hidden="true">
-                            <img src="assets/icons/step-calendar.png" width="18" height="18" alt="" aria-hidden="true">
+                        <span class="step-icon-box">
+                            <img src="assets/icons/step-calendar.png" width="18" height="18" alt="">
                         </span>
                         <h3 class="step-title">Rezervo</h3>
                         <p class="step-desc">
@@ -177,8 +179,8 @@
                     </article>
 
                     <article class="step-item">
-                        <span class="step-icon-box" aria-hidden="true">
-                            <img src="assets/icons/step-smile.png" width="18" height="18" alt="" aria-hidden="true">
+                        <span class="step-icon-box">
+                            <img src="assets/icons/step-smile.png" width="18" height="18" alt="">
                         </span>
                         <h3 class="step-title">Shijo</h3>
                         <p class="step-desc">
@@ -192,7 +194,7 @@
     </section>
 
     <!-- Business CTA Banner -->
-    <section class="business-cta-section" aria-labelledby="business-cta-heading">
+    <section class="business-cta-section">
         <div class="business-cta-container">
             <div class="business-cta-banner">
                 <div class="business-cta-text">
@@ -204,20 +206,20 @@
                     </p>
                 </div>
 
-                <a href="pages/business-register.html" class="btn-business-cta">
+                <a href="pages/register.html" class="btn-business-cta">
                     <span>Regjistro biznesin</span>
-                    <img src="assets/icons/cta-arrow.png" width="16" height="16" alt="" aria-hidden="true">
+                    <img src="assets/icons/cta-arrow.png" width="16" height="16" alt="">
                 </a>
             </div>
         </div>
     </section>
 
-    <footer class="site-footer">
+    <footer class="site-footer" id="na-kontakto">
     <div class="footer-container">
         <div class="footer-top">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo" aria-label="Radha Kryefaqja">
-                    <span class="footer-logo-bars" aria-hidden="true">
+                <a href="index.html" class="footer-logo">
+                    <span class="footer-logo-bars">
                         <span></span>
                         <span></span>
                         <span></span>
@@ -231,7 +233,7 @@
 
             <div class="footer-col">
                 <h2 class="footer-heading">Kontakti</h2>
-                <ul class="footer-list footer-contact-list">
+                <ul class="footer-list">
                     <li><a href="mailto:info@radha.xk">info@radha.xk</a></li>
                     <li><a href="tel:+38344123456">+383 44 123 456</a></li>
                     <li><span>Rr. Nëna Terezë, Prishtinë</span></li>
