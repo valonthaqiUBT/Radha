@@ -70,8 +70,8 @@
         width: 100%;
     }
 
-    .main-navigation.is-open .nav-login-mobile {
-        display: inline-block;
+    .nav-login-mobile {
+        display: block;
     }
 }
 
@@ -265,25 +265,3 @@
         gap: 12px;
     }
 }
-
-/* Login Page */
-@media (max-width: 850px) {
-    .login-page {
-        flex-direction: column;
-    }
-
-    .login-left {
-        width: 100%;
-        padding: 24px 20px;
-        gap: 20px;
-    }
-
-    .login-big-title {
-        font-size: 30px;
-    }
-
-    .login-copy {
-        display: none;
-    }
-}
-
