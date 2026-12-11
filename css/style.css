@@ -443,3 +443,62 @@ body {
     outline: none;
     border-color: #202820;
 }
+
+/* Business dashboard */
+.dashboard-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.dashboard-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #6b726b;
+    font-size: 14px;
+}
+
+.dashboard-section {
+    padding: 28px 32px;
+    margin-bottom: 24px;
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.dashboard-table th {
+    background: #f1efe9;
+    color: #6b726b;
+    text-align: left;
+    padding: 12px 16px;
+}
+
+.dashboard-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eceae4;
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: #e9f0e8;
+}
+
+.status-pending {
+    background: #f7ead9;
+}
+
+.status-done {
+    background: #eceae4;
+}
+
+.save-btn {
+    width: auto;
+    margin-top: 16px;
+    padding: 12px 24px;
+}

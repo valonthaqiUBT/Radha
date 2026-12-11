@@ -4,17 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radha — Paneli</title>
+    <title>Radha — Paneli i biznesit</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/header.css">
-    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/auth.css">
+    <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../css/responsive.css">
-    <script src="../js/main.js" defer></script>
 </head>
 
 <body>
-    <header class="site-header">
-        <div class="header-container">
+    <main class="dashboard-main">
+
+        <!-- Logo dhe pronari -->
+        <div class="dashboard-top">
             <a href="../index.html" class="logo-link">
                 <svg class="logo-mark" width="26" height="26" viewBox="0 0 36 36" fill="none">
                     <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#202820"></rect>
@@ -23,31 +25,138 @@
                 </svg>
                 <span class="logo-text">Radha.</span>
             </a>
+            <p>Pronari: Driton Krasniqi</p>
+        </div>
 
-            <nav class="main-navigation" id="main-navigation">
-                <ul class="nav-list">
-                    <li><a href="../index.html">Ballina</a></li>
-                    <li><a href="explore.html">Eksploro</a></li>
-                    <li><a href="../index.html#how-it-works-card">Si funksionon</a></li>
-                    <li><a href="contact.html">Na kontakto</a></li>
-                    <li class="nav-login-mobile"><a href="login.html">Hyr</a></li>
-                </ul>
-            </nav>
+        <h1>Paneli i biznesit</h1>
 
-            <div class="header-actions">
-                <a href="login.html" class="nav-login">Hyr</a>
-                <a href="register.html" class="btn-primary">Regjistrohu</a>
+        <!-- Rezervimet -->
+        <section class="how-it-works-card dashboard-section">
+            <h2 class="how-it-works-title">Rezervimet</h2>
+
+            <div class="table-wrap">
+                <table class="dashboard-table">
+                    <tr>
+                        <th>Klienti</th>
+                        <th>Shërbimi</th>
+                        <th>Data &amp; Ora</th>
+                        <th>Statusi</th>
+                    </tr>
+                    <tr>
+                        <td>Blerim Morina</td>
+                        <td>Qethje + Rregullim mjekre</td>
+                        <td>05.12.2026 • 14:30</td>
+                        <td><span class="status-badge status-confirmed">E konfirmuar</span></td>
+                    </tr>
+                    <tr>
+                        <td>Faton Rexhepi</td>
+                        <td>Qethje klasike</td>
+                        <td>05.12.2026 • 16:00</td>
+                        <td><span class="status-badge status-pending">Në pritje</span></td>
+                    </tr>
+                    <tr>
+                        <td>Kujtim Bytyqi</td>
+                        <td>Rregullim mjekre</td>
+                        <td>04.12.2026 • 18:00</td>
+                        <td><span class="status-badge status-done">Përfunduar</span></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Orari i punës -->
+        <section class="how-it-works-card dashboard-section">
+            <h2 class="how-it-works-title">Orari i punës</h2>
+
+            <table class="dashboard-table">
+                <tr>
+                    <td>E hënë - E premte</td>
+                    <td><input type="text" value="09:00 - 18:00"></td>
+                </tr>
+                <tr>
+                    <td>E shtunë</td>
+                    <td><input type="text" value="09:00 - 16:00"></td>
+                </tr>
+                <tr>
+                    <td>E diel</td>
+                    <td><input type="text" value="Mbyllur"></td>
+                </tr>
+            </table>
+
+            <button type="button" class="login-btn save-btn">Ruaj orarin</button>
+        </section>
+
+        <!-- Profili i biznesit -->
+        <section class="how-it-works-card dashboard-section">
+            <h2 class="how-it-works-title">Profili i biznesit</h2>
+
+            <form class="contact-form" action="#">
+                <div class="register-row">
+                    <div class="register-col">
+                        <label for="business-name">Emri i biznesit</label>
+                        <input type="text" id="business-name" value="Berberhana Tradita">
+                    </div>
+                    <div class="register-col">
+                        <label for="business-city">Qyteti</label>
+                        <input type="text" id="business-city" value="Prishtinë">
+                    </div>
+                </div>
+
+                <div class="register-row">
+                    <div class="register-col">
+                        <label for="business-phone">Telefoni</label>
+                        <input type="tel" id="business-phone" value="+383 44 123 456">
+                    </div>
+                    <div class="register-col">
+                        <label for="business-email">Email</label>
+                        <input type="email" id="business-email" value="info@tradita.com">
+                    </div>
+                </div>
+
+                <label for="business-desc">Përshkrimi</label>
+                <textarea id="business-desc" rows="4">Berberhanë tradicionale në qendër të Prishtinës.</textarea>
+
+                <button type="button" class="login-btn save-btn">Ruaj ndryshimet</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="../index.html" class="footer-logo" aria-label="Radha Kryefaqja">
+                    <span class="footer-logo-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span class="footer-logo-text">radha<span>.</span></span>
+                </a>
+                <p class="footer-tagline">
+                    Një radhë. Shumë mundësi. Platforma moderne për rezervime dhe termine në Kosovë.
+                </p>
             </div>
 
-            <button class="menu-button" type="button">
-                <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 36 36" fill="none">
-                    <rect x="4" y="6" width="28" height="5" rx="2.5" fill="#141413"></rect>
-                    <rect x="4" y="15.5" width="20" height="5" rx="2.5" fill="#141413"></rect>
-                    <rect x="4" y="25" width="12" height="5" rx="2.5" fill="#141413"></rect>
-                </svg>
-            </button>
+            <div class="footer-col">
+                <h2 class="footer-heading">Kontakti</h2>
+                <ul class="footer-list footer-contact-list">
+                    <li><a href="mailto:info@radha.xk">info@radha.xk</a></li>
+                    <li><a href="tel:+38344123456">+383 44 123 456</a></li>
+                    <li><span>Rr. Nëna Terezë, Prishtinë</span></li>
+                </ul>
+            </div>
         </div>
-    </header>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                &copy; 2026 radha. Të gjitha të drejtat e rezervuara.
+            </p>
+        </div>
+    </div>
+    </footer>
 </body>
 
 </html>
