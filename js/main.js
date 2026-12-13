@@ -75,3 +75,37 @@ if (togglePasswordBtn) {
         }
     });
 }
+
+// Image slider
+const slides = document.querySelectorAll(".slide");
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+let currentSlide = 0;
+
+function showSlide(n) {
+    slides[currentSlide].hidden = true;
+    currentSlide = n;
+
+    if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+    }
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    slides[currentSlide].hidden = false;
+}
+
+if (prevBtn) {
+    prevBtn.addEventListener("click", function () {
+        showSlide(currentSlide - 1);
+    });
+
+    nextBtn.addEventListener("click", function () {
+        showSlide(currentSlide + 1);
+    });
+
+    setInterval(function () {
+        showSlide(currentSlide + 1);
+    }, 4000);
+}
