@@ -5,7 +5,7 @@
 
 Radha eshte nje platforme web qe mundeson kerkimin e bizneseve dhe rezervimin e termineve ne nje vend te vetem.
 
-Platforma synon te lehtesoje procesin e rezervimit per kliente dhe menaxhimin e termineve per biznese te ndryshme, si berbere, sallone bukurie, restorante dhe kompani te veturave me qira.
+Platforma synon te lehtesoje procesin e rezervimit per kliente dhe menaxhimin e termineve per biznese te ndryshme, si berbere, sallone bukurie, restorante dhe kompani te veturave me qera.
 
 ## Qellimi i projektit
 
