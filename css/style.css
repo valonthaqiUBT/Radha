@@ -482,21 +482,6 @@ body {
     border-bottom: 1px solid #eceae4;
 }
 
-.status-badge {
-    padding: 4px 10px;
-    border-radius: 999px;
-    font-size: 12px;
-    background: #e9f0e8;
-}
-
-.status-pending {
-    background: #f7ead9;
-}
-
-.status-done {
-    background: #eceae4;
-}
-
 .save-btn {
     width: auto;
     margin-top: 16px;
