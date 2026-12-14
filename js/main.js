@@ -1,4 +1,3 @@
-// Mobile menu
 const menuButton = document.querySelector(".menu-button");
 const mainNavigation = document.querySelector(".main-navigation");
 
@@ -8,7 +7,6 @@ if (menuButton) {
     });
 }
 
-// Search on the explore page
 const searchForm = document.querySelector(".hero-search-form");
 const searchInput = document.getElementById("hero-service");
 const locationSelect = document.getElementById("hero-location");
@@ -60,7 +58,6 @@ if (searchForm) {
     });
 }
 
-// Show / hide password
 const passwordInput = document.getElementById("password");
 const togglePasswordBtn = document.getElementById("toggle-password-btn");
 
@@ -76,7 +73,6 @@ if (togglePasswordBtn) {
     });
 }
 
-// Image slider
 const slides = document.querySelectorAll(".slide");
 const prevBtn = document.getElementById("prev-btn");
 const nextBtn = document.getElementById("next-btn");
